@@ -9,7 +9,7 @@
 % This work has the LPPL maintenance status "maintained".
 % The Current Maintainer of this work is Justas Arbatauskis.
 \NeedsTeXFormat{LaTeX2e}[2022-06-01]
-\ProvidesClass{ltsaskaita}[2026/11/09 v1.0 Invoices in Lithuanian]
+\ProvidesClass{ltsaskaita}[2026/12/31 v1.1 Invoices in Lithuanian]
 \newif\if@ltspvm
 \DeclareOption{pvm}{\@ltspvmtrue}
 \DeclareOption*{\PassOptionsToClass{\CurrentOption}{article}}

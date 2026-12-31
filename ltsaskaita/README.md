@@ -7,3 +7,5 @@ See `ltsaskaita-doc.pdf` for the commands and `ltsaskaita-pavyzdys.pdf` for an e
 Maintainer: Justas Arbatauskis. Home page: <https://kokybiskasvetaine.lt/>. Source and issues: <https://github.com/ello-lithuania/latex-lietuviskai>.
 
 Licence: LaTeX Project Public License 1.3c.
+
+Changes: 1.1 (2026-12-31) – version bump for the CTAN catalogue entry (home page); no changes to the commands. 1.0 (2026-11-09) – first release.
